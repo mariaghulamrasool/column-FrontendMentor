@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <!-- Googole Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,700&display=swap" rel="stylesheet">
+  
+  <title>Frontend Mentor | 3-column preview card component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { 
+      color: hsl(228, 45%, 44%);
+      justify-items: flex-end;
+    }
+
+    *
+    {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+      font-family: sans-serif;
+      border: 0;
+      outline: 0;
+    }
+
+    body 
+    { 
+      /* center */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+
+      background-color: hsl(0, 0%, 95%);
+    }
+
+  .cars_cards
+  {
+      width: 800px;
+      height: 400px;
+      background-color: azure;
+      border-radius: 5%;
+
+      display: flex;
+      
+  }
+
+  .card
+  {
+    padding: 40px;
+  }
+
+  .card_1, .card_1 button
+  {
+    background-color: hsl(31, 77%, 52%);
+  }
+
+  .card_1
+  {
+    border-radius: 10px 0px 0px 10px;
+  }
+
+  .card_2
+  {
+    background-color: hsl(184, 100%, 22%);
+  }
+
+  .card_3
+  {
+    background-color: hsl(179, 100%, 13%);
+    border-radius: 0px 10px 10px 0px;
+  }
+
+
+
+  .car_name, button
+  {
+    color: hsl(0, 0%, 95%);
+  }
+
+  .car_name
+  {
+    padding: 25px 0px;
+    font-family: "Big Shoulders", sans-serif;
+    font-weight: 700;
+  }
+
+  .car_description
+  {
+    color: hsla(0, 0%, 100%, 0.75);
+    padding-bottom: 40px;
+    line-height: 20px;
+    font-family: "Lexend Deca", sans-serif;
+  }
+
+  button
+  {
+    border: 2px solid hsl(0, 0%, 95%);
+    padding: 10px 15px;
+    border-radius: 25px;
+  }
+
+  .card_1 button
+  {
+    background-color: hsl(31, 77%, 52%);
+  }
+
+  .card_2 button
+  {
+    background-color: hsl(184, 100%, 22%);
+  }
+
+  .card_3 button
+  {
+    background-color: hsl(179, 100%, 13%);
+  }
+
+  button:hover 
+  {
+    cursor: pointer;
+  }
+
+
+  @media (min-width: 376px) and (max-width : 850px){
+    .cars_cards
+    {
+      width: 350px;
+      height: 350px;
+      background-color: azure;
+      border-radius: 5%;
+
+      display: flex;
+      
+  }
+
+  .card
+  {
+    padding: 15px;
+  }
+
+  .car_name
+  {
+    padding: 15px 0px;
+    font-weight: 700;
+    font-size: 18px;
+  }
+
+    .car_description
+  {
+    font-size: 13px;
+    padding-bottom: 15px;
+    line-height: 15px;
+    font-family: "Lexend Deca", sans-serif;
+  }
+
+  button
+  {
+    font-size: 10px;
+    white-space: nowrap;
+    padding: 10px 20px;
+    border-radius: 25px;
+  }
+
+
+  }
+
+  /* Mobile */
+  @media (max-width: 375px ){
+
+    body
+    {
+      padding: 0px 40px 100px 40px;
+    }
+
+    .cars_cards{
+      display: flex;
+      flex-direction: column;
+      
+    }
+
+    .card_1
+    {
+      border-radius: 10px 10px 0px 0px;
+    }
+
+    .card_3 
+    {
+      border-radius: 0px 0px 10px 10px;
+    }
+
+      .car_description
+  {
+    color: hsla(0, 0%, 100%, 0.75);
+    padding-bottom: 20px;
+    line-height: 18px;
+    font-family: "Lexend Deca", sans-serif;
+  }
+
+  }
+  
+
+  </style>
+</head>
+<body>
+  <div class="cars_cards">
+
+    <article class="card card_1">
+      <img src="./images/icon-sedans.svg" alt="sedan icon" class="car_icon">
+      <h2 class="car_name">Sedans</h2>
+      <p class="car_description">
+        Choose a sedan for its affordability and excellent fuel economy. Ideal for cruising in the city or on your next road trip.
+      </p>
+      <button>Learn More</button>
+    </article>
+
+    <article class="card card_2">
+      <img src="./images/icon-suvs.svg" alt="suvs icon" class="car_icon">
+      <h2 class="car_name">SUVs</h2>
+      <p class="car_description">
+        Take an SUV for its spacious interior, power, and versatility. Perfect for your next family vacation and off-road adventures.
+      </p>
+      <button>Learn More</button>
+    </article>
+
+    <article class="card card_3">
+      <img src="./images/icon-luxury.svg" alt="luxury icon" class="car_icon">
+      <h2 class="car_name">Luxury</h2>
+      <p class="car_description">
+        Cruise in the best car brands without the bloated prices. Enjoy the enhanced comfort of a luxury rental and arrive in style.
+      </p>
+      <button>Learn More</button>
+    </article>
+
+  </div>
+
+
+  <!-- <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div> -->
+</body>
+</html>
